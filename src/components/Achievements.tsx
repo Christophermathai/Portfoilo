@@ -12,6 +12,13 @@ interface Achievement {
 }
 
 const achievements: Achievement[] = [
+  {
+    place: "3RD",
+    event: "Coding Debugging",
+    venue: "Gateways 2026 · CHRIST University, Bangalore",
+    badge: "3RD PLACE · CHRIST",
+    featured: false,
+  },
   { 
     place: "1ST", 
     event: "Code Crafters", 
