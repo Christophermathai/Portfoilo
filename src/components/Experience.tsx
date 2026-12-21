@@ -15,6 +15,14 @@ interface ExperienceItem {
 const experiences: ExperienceItem[] = [
   {
     num: "01",
+    date: "Jun 2026 – Oct 2026",
+    role: "AI Solutions Engineer Intern",
+    company: "Aurenza AI",
+    tag: "AI ENGINEERING",
+    desc: "Architected 6+ end-to-end features including AI-powered takeout ordering and restaurant booking automation, optimized customer pronunciation handling and menu intent recognition, and designed 4 scalable management modules including a restaurant admin portal and neighboring table connectivity system.",
+  },
+  {
+    num: "02",
     date: "Mar 2026 – May 2026",
     role: "Data Science & Analytics",
     company: "Wheeltrix",
@@ -22,7 +30,7 @@ const experiences: ExperienceItem[] = [
     desc: "Successfully completed the Data Science & Analytics Course, developing core competencies in data processing, analytics, and modeling methodologies.",
   },
   {
-    num: "02",
+    num: "03",
     date: "May 2025 – Jul 2025",
     role: "Data Analyst Intern",
     company: "Unified Mentor Pvt. Ltd.",
@@ -30,7 +38,7 @@ const experiences: ExperienceItem[] = [
     desc: "End-to-end analysis on 4 projects — COVID-19 clinical trials, Coca-Cola stock prediction, web threat detection, and EV sales across India. Applied Python data stack for EDA, statistical modeling, and predictive analytics.",
   },
   {
-    num: "03",
+    num: "04",
     date: "Nov 2024",
     role: "AI Intern",
     company: "AccelerateX",
@@ -38,7 +46,7 @@ const experiences: ExperienceItem[] = [
     desc: "Foundational AI project covering data preprocessing, model building, and deployment under industry mentorship.",
   },
   {
-    num: "04",
+    num: "05",
     date: "Apr 2024 – May 2024",
     role: "Web Development Intern",
     company: "Megatrend Knowledge Management Systems",
